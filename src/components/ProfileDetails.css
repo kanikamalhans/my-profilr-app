@@ -1,0 +1,25 @@
+.profile-details {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* Space between details */
+  margin-top: 20px;
+  font-size: 14px;
+  color: #777;
+}
+
+.profile-details p {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.detail-icon {
+  color: #999; /* Icon color */
+}
+
+.github-link {
+  color: inherit; /* Inherit color from parent */
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
